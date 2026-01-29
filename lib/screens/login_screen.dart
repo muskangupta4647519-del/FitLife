@@ -66,7 +66,7 @@ class LoginScreen extends StatelessWidget {
         decoration: InputDecoration(
           hintText: hint,
           filled: true,
-          fillColor: Colors.grey[200],
+          fillColor: Colors.blue[200],
           border: OutlineInputBorder(
             borderRadius: BorderRadius.circular(15),
             borderSide: BorderSide.none,
